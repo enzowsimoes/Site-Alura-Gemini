@@ -1,0 +1,418 @@
+[
+  {
+    "nome": "Back to the Future",
+    "ano": 1985,
+    "tema": "Science Fiction",
+    "descricao": "Filme baseado em Viagem no Tempo",
+    "link": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "tags": [
+      "Viagem no Tempo",
+      "Cómedia",
+      "Clássico",
+      "Aventura"
+    ]
+  },
+  {
+    "nome": "Interstellar",
+    "ano": 2014,
+    "tema": "Science Fiction",
+    "descricao": "Filme baseado em Viagem no Espaço",
+    "link": "https://pt.wikipedia.org/wiki/Interstellar",
+    "tags": [
+      "Utopia",
+      "Viagem no Espaço",
+      "Drama",
+      "Vencedor de Oscar"
+    ]
+  },
+  {
+    "nome": "Blade Runner",
+    "ano": 1982,
+    "tema": "Science Fiction",
+    "descricao": "Em uma Los Angeles futurista, um ex-policial caça replicantes, androides criados para serem escravos.",
+    "link": "https://pt.wikipedia.org/wiki/Blade_Runner",
+    "tags": [
+      "Cyberpunk",
+      "Distopia",
+      "Neo-Noir",
+      "Inteligência Artificial"
+    ]
+  },
+  {
+    "nome": "The Matrix",
+    "ano": 1999,
+    "tema": "Science Fiction",
+    "descricao": "Um hacker descobre que a realidade é uma simulação e se junta a uma rebelião contra as máquinas.",
+    "link": "https://pt.wikipedia.org/wiki/The_Matrix",
+    "tags": [
+      "Cyberpunk",
+      "Ação",
+      "Realidade Simulada",
+      "Filosofia"
+    ]
+  },
+  {
+    "nome": "2001: A Space Odyssey",
+    "ano": 1968,
+    "tema": "Science Fiction",
+    "descricao": "Uma jornada espacial épica que explora a evolução humana, tecnologia e inteligência artificial.",
+    "link": "https://pt.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+    "tags": [
+      "Viagem Espacial",
+      "Inteligência Artificial",
+      "Clássico",
+      "Filosofia"
+    ]
+  },
+  {
+    "nome": "Arrival",
+    "ano": 2016,
+    "tema": "Science Fiction",
+    "descricao": "Uma linguista é recrutada pelos militares para se comunicar com formas de vida alienígenas após sua chegada à Terra.",
+    "link": "https://pt.wikipedia.org/wiki/Arrival_(filme)",
+    "tags": [
+      "Contato Alienígena",
+      "Linguística",
+      "Drama",
+      "Suspense"
+    ]
+  },
+  {
+    "nome": "Star Wars: Uma Nova Esperança",
+    "ano": 1977,
+    "tema": "Science Fiction",
+    "descricao": "Um jovem se junta a uma rebelião para combater o Império Galáctico e resgatar uma princesa.",
+    "link": "https://pt.wikipedia.org/wiki/Star_Wars:_Episódio_IV_–_Uma_Nova_Esperança",
+    "tags": [
+      "Aventura Espacial",
+      "Ópera Espacial",
+      "Clássico",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "Alien, o Oitavo Passageiro",
+    "tema": "Science Fiction",
+    "descricao": "Um marco do horror espacial que redefine a ficção científica sombria. A tripulação de uma nave comercial espacial lida com uma criatura alienígena aterrorizante e implacável a bordo. Foco no design visceral e na tensão claustrofóbica.",
+    "ano": 1979,
+    "link": "https://pt.wikipedia.org/wiki/Alien,_o_Oitavo_Passageiro",
+    "tags": [
+      "Horror Espacial",
+      "Clássico Cult",
+      "Survival",
+      "Design de Produção"
+    ]
+  },
+  {
+    "nome": "O Exterminador do Futuro 2: O Julgamento Final",
+    "tema": "Science Fiction",
+    "descricao": "Considerado um dos maiores filmes de ação e ficção científica já feitos. Um ciborgue é enviado de volta no tempo para proteger o jovem John Connor de um novo e mais avançado Exterminador, o T-1000, feito de metal líquido. Revolucionário em seus efeitos visuais.",
+    "ano": 1991,
+    "link": "https://pt.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+    "tags": [
+      "Ação",
+      "Viagem no Tempo",
+      "Efeitos Visuais",
+      "Cyberpunk"
+    ]
+  },
+  {
+    "nome": "Filhos da Esperança",
+    "tema": "Science Fiction",
+    "descricao": "Ambientado em 2027, onde a humanidade enfrenta a extinção devido à infertilidade global. Um ex-ativista precisa proteger a única mulher grávida conhecida, em uma jornada angustiante por um mundo distópico e caótico. Conhecido por sua cinematografia imersiva e planos-sequência.",
+    "ano": 2006,
+    "link": "https://pt.wikipedia.org/wiki/Children_of_Men",
+    "tags": [
+      "Distopia",
+      "Drama",
+      "Apocalíptico",
+      "Vencedor de Oscar"
+    ]
+  },
+  {
+    "nome": "Gravidade",
+    "tema": "Science Fiction",
+    "descricao": "Dois astronautas ficam à deriva no espaço após a destruição de sua estação. Este filme é uma experiência sensorial e de tirar o fôlego sobre a luta pela sobrevivência em um ambiente hostil e visualmente deslumbrante. Vencedor de múltiplos Oscars técnicos.",
+    "ano": 2013,
+    "link": "https://pt.wikipedia.org/wiki/Gravity_(filme)",
+    "tags": [
+      "Thriller Espacial",
+      "Vencedor de Oscar",
+      "Sobrevivência",
+      "Visualmente Impressionante"
+    ]
+  },
+  {
+    "nome": "Ex Machina",
+    "tema": "Science Fiction",
+    "descricao": "Um programador é convidado a participar de um experimento inovador: avaliar as qualidades humanas de uma inteligência artificial feminina e sedutora, alojada no corpo de um robô. Uma meditação intensa e psicológica sobre o futuro da IA e a natureza da consciência.",
+    "ano": 2014,
+    "link": "https://pt.wikipedia.org/wiki/Ex_Machina",
+    "tags": [
+      "Inteligência Artificial",
+      "Suspense Psicológico",
+      "Independente",
+      "Filosofia"
+    ]
+  },
+  {
+    "nome": "Metrópolis",
+    "tema": "Science Fiction",
+    "descricao": "Um clássico mudo fundamental para a ficção científica. Situado em uma sociedade futurista rigidamente dividida entre a classe trabalhadora subterrânea e os pensadores ricos que vivem na superfície. Visualmente revolucionário para sua época, explorando temas de luta de classes e tecnologia.",
+    "ano": 1927,
+    "link": "https://pt.wikipedia.org/wiki/Metr%C3%B3polis_(filme)",
+    "tags": [
+      "Clássico Mudo",
+      "Distopia",
+      "Cinema Alemão",
+      "Marco Histórico"
+    ]
+  },
+  {
+    "nome": "E.T. o Extraterrestre",
+    "tema": "Science Fiction",
+    "descricao": "Uma obra-prima de Steven Spielberg que captura a maravilha e a inocência da ficção científica juvenil. Um garoto solitário faz amizade com um ser extraterrestre abandonado na Terra e tenta ajudá-lo a voltar para casa, evitando as autoridades governamentais.",
+    "ano": 1982,
+    "link": "https://pt.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+    "tags": [
+      "Aventura",
+      "Drama Familiar",
+      "Fantasia",
+      "Steven Spielberg"
+    ]
+  },
+  {
+    "nome": "O Vingador do Futuro",
+    "tema": "Science Fiction",
+    "descricao": "Douglas Quaid, um operário da construção civil, decide implantar falsas memórias de férias em Marte. No entanto, o procedimento revela que ele pode ser um agente secreto com a memória apagada. Uma ficção científica de ação hiperbólica baseada em Philip K. Dick.",
+    "ano": 1990,
+    "link": "https://pt.wikipedia.org/wiki/Total_Recall_(1990)",
+    "tags": [
+      "Ação",
+      "Memória e Identidade",
+      "Philip K. Dick",
+      "Marte"
+    ]
+  },
+  {
+    "nome": "Encontros Imediatos de Terceiro Grau",
+    "tema": "Science Fiction",
+    "descricao": "Após um encontro com um Objeto Voador Não Identificado, um eletricista de Indiana fica obcecado em encontrar uma montanha específica, o único lugar onde o contato com alienígenas pode se concretizar. Um conto de admiração e busca pela verdade.",
+    "ano": 1977,
+    "link": "https://pt.wikipedia.org/wiki/Close_Encounters_of_the_Third_Kind",
+    "tags": [
+      "Steven Spielberg",
+      "Contato Alienígena",
+      "Aventura",
+      "Vencedor de Oscar"
+    ]
+  },
+  {
+    "nome": "Solaris",
+    "tema": "Science Fiction",
+    "descricao": "O psicólogo Kris Kelvin é enviado a uma estação espacial orbitando o misterioso planeta Solaris, cuja superfície aquática parece ter o poder de manifestar as memórias reprimidas dos tripulantes. Uma obra filosófica e meditativa sobre a natureza da dor e da memória.",
+    "ano": 1972,
+    "link": "https://pt.wikipedia.org/wiki/Solaris_(filme_de_1972)",
+    "tags": [
+      "Filosofia",
+      "Drama Psicológico",
+      "Cinema Russo",
+      "Viagem Espacial"
+    ]
+  },
+  {
+    "nome": "Looper: Assassinos do Futuro",
+    "tema": "Science Fiction",
+    "descricao": "No futuro, quando a máfia quer eliminar alguém, ela o envia 30 anos para o passado para ser morto por assassinos de aluguel chamados Loopers. A vida de Joe é virada de cabeça para baixo quando seu próximo alvo é seu eu mais velho. Um suspense inteligente sobre os paradoxos da viagem no tempo.",
+    "ano": 2012,
+    "link": "https://pt.wikipedia.org/wiki/Looper_(filme)",
+    "tags": [
+      "Viagem no Tempo",
+      "Ação",
+      "Suspense",
+      "Dilemas Morais"
+    ]
+  },
+  {
+    "nome": "Jurassic Park: O Parque dos Dinossauros",
+    "tema": "Science Fiction",
+    "descricao": "Um bilionário consegue recriar dinossauros através de engenharia genética para um parque temático. Antes da inauguração, especialistas são convocados para testar a segurança, mas logo o controle falha e as criaturas pré-históricas se libertam. Um marco nos efeitos visuais e na aventura.",
+    "ano": 1993,
+    "link": "https://pt.wikipedia.org/wiki/Jurassic_Park",
+    "tags": [
+      "Aventura",
+      "Biotecnologia",
+      "Steven Spielberg",
+      "Efeitos Especiais"
+    ]
+  },
+  {
+    "nome": "Minority Report: A Nova Lei",
+    "tema": "Science Fiction",
+    "descricao": "Baseado em um conto de Philip K. Dick, o filme se passa em um futuro onde uma unidade de polícia usa três 'Pre-Cogs' para prever crimes antes que eles aconteçam. O chefe da unidade é ele próprio acusado de um assassinato futuro, forçando-o a fugir e questionar o sistema.",
+    "ano": 2002,
+    "link": "https://pt.wikipedia.org/wiki/Minority_Report_(filme)",
+    "tags": [
+      "Policial",
+      "Distopia",
+      "Philip K. Dick",
+      "Previsão do Futuro"
+    ]
+  },
+  {
+    "nome": "Primer",
+    "tema": "Science Fiction",
+    "descricao": "Quatro engenheiros em tempo parcial constroem, acidentalmente, um dispositivo que parece afetar a passagem do tempo. Este filme de baixo orçamento é conhecido por sua complexidade e precisão científica na abordagem da viagem temporal, exigindo múltiplas visualizações.",
+    "ano": 2004,
+    "link": "https://pt.wikipedia.org/wiki/Primer_(filme)",
+    "tags": [
+      "Viagem no Tempo",
+      "Filme Cult",
+      "Quebra-Cabeça",
+      "Independente"
+    ]
+  },
+  {
+    "nome": "RoboCop",
+    "tema": "Science Fiction",
+    "descricao": "Em uma Detroit futurista e controlada por mega-corporações, um policial brutalmente assassinado é ressuscitado como um ciborgue patrulheiro. O filme é uma sátira violenta e perspicaz da mídia, da política e da ganância corporativa americana.",
+    "ano": 1987,
+    "link": "https://pt.wikipedia.org/wiki/RoboCop",
+    "tags": [
+      "Cyberpunk",
+      "Ação",
+      "Sátira Social",
+      "Violência Explícita"
+    ]
+  },
+  {
+    "nome": "A Origem",
+    "tema": "Science Fiction",
+    "descricao": "Dom Cobb é um ladrão habilidoso, o melhor na perigosa arte da extração, roubando segredos valiosos das profundezas do subconsciente durante o estado de sonho. Ele recebe a tarefa impossível de 'inserção': plantar uma ideia na mente de alguém.",
+    "ano": 2010,
+    "link": "https://pt.wikipedia.org/wiki/Inception",
+    "tags": [
+      "Thriller",
+      "Mundos de Sonho",
+      "Ação",
+      "Vencedor de Oscar"
+    ]
+  },
+  {
+    "nome": "Gattaca: A Experiência Genética",
+    "tema": "Science Fiction",
+    "descricao": "Num futuro onde a eugenia governa a sociedade, a vida de uma pessoa é determinada por seu código genético. Vincent, 'inválido' geneticamente, tenta burlar o sistema comprando a identidade de um atleta superior para realizar seu sonho de viajar ao espaço.",
+    "ano": 1997,
+    "link": "https://pt.wikipedia.org/wiki/Gattaca",
+    "tags": [
+      "Distopia Genética",
+      "Thriller",
+      "Drama",
+      "Futuro Próximo"
+    ]
+  },
+  {
+    "nome": "Fuga de Nova York",
+    "tema": "Science Fiction",
+    "descricao": "Em um futuro próximo, Manhattan se transformou em uma prisão de segurança máxima. Quando o avião do presidente dos EUA cai na ilha, o ex-soldado Snake Plissken é enviado para resgatá-lo em troca de sua liberdade. Um filme essencial do cinema de ação e distopia.",
+    "ano": 1981,
+    "link": "https://pt.wikipedia.org/wiki/Escape_from_New_York",
+    "tags": [
+      "Pós-Apocalíptico",
+      "Ação",
+      "Cult Clássico",
+      "Cyberpunk"
+    ]
+  },
+  {
+    "nome": "A.I. Inteligência Artificial",
+    "tema": "Science Fiction",
+    "descricao": "Dirigido por Steven Spielberg a partir de um projeto inacabado de Stanley Kubrick. Conta a história de David, um garoto robô com a capacidade de amar, que embarca em uma busca existencial para se tornar um humano de verdade e ganhar o amor de sua mãe adotiva.",
+    "ano": 2001,
+    "link": "https://pt.wikipedia.org/wiki/A.I._Artificial_Intelligence",
+    "tags": [
+      "Inteligência Artificial",
+      "Drama",
+      "Busca Existencial",
+      "Steven Spielberg"
+    ]
+  },
+  {
+    "nome": "Lunar",
+    "tema": "Science Fiction",
+    "descricao": "Sam Bell é um astronauta em uma missão de três anos na Lua, minerando hélio-3. Vivendo em isolamento com apenas um robô como companhia, ele começa a questionar sua sanidade e a natureza de sua realidade após um acidente. Um suspense psicológico aclamado.",
+    "ano": 2009,
+    "link": "https://pt.wikipedia.org/wiki/Moon_(filme)",
+    "tags": [
+      "Suspense Psicológico",
+      "Clonagem",
+      "Isolamento Espacial",
+      "Independente"
+    ]
+  },
+  {
+    "nome": "Cidade das Sombras",
+    "tema": "Science Fiction",
+    "descricao": "Um homem acorda em um hotel sem memória, sendo caçado por seres misteriosos conhecidos como 'Os Estranhos'. Ele descobre que sua cidade é um experimento gigantesco e que a realidade é constantemente reconfigurada. Um filme neo-noir atmosférico que influenciou 'The Matrix'.",
+    "ano": 1998,
+    "link": "https://pt.wikipedia.org/wiki/Dark_City_(1998)",
+    "tags": [
+      "Film Noir",
+      "Neo-Noir",
+      "Realidade Simulada",
+      "Mistério"
+    ]
+  },
+  {
+    "nome": "Brazil: O Filme",
+    "tema": "Science Fiction",
+    "descricao": "Uma sátira distópica surreal de Terry Gilliam. Sam Lowry, um funcionário de baixo escalão, vive em um futuro regido por uma burocracia ineficiente e sufocante. Seus sonhos românticos o levam a se rebelar contra o sistema totalitário. Uma crítica social icônica.",
+    "ano": 1985,
+    "link": "https://pt.wikipedia.org/wiki/Brazil_(filme)",
+    "tags": [
+      "Sátira Política",
+      "Distopia Burocrática",
+      "Surrealismo",
+      "Comédia Sombria"
+    ]
+  },
+  {
+    "nome": "O Expresso do Amanhã",
+    "tema": "Science Fiction",
+    "descricao": "Após uma experiência fracassada de geoengenharia transformar o planeta em uma esfera congelada, os últimos sobreviventes da humanidade vivem a bordo de um trem que nunca para. O filme é uma alegoria intensa sobre luta de classes e revolução, à medida que os passageiros do vagão traseiro lutam para avançar.",
+    "ano": 2013,
+    "link": "https://pt.wikipedia.org/wiki/Snowpiercer_(filme)",
+    "tags": [
+      "Pós-Apocalíptico",
+      "Ação",
+      "Alegoria Social",
+      "Bong Joon-ho"
+    ]
+  },
+  {
+    "nome": "Contato",
+    "tema": "Science Fiction",
+    "descricao": "Baseado na obra de Carl Sagan. A astrônoma Dr. Ellie Arroway dedica sua vida à busca por inteligência extraterrestre. Seu trabalho é recompensado quando ela descobre um sinal que fornece instruções para a construção de uma máquina capaz de realizar o primeiro contato humano.",
+    "ano": 1997,
+    "link": "https://pt.wikipedia.org/wiki/Contact_(filme_de_1997)",
+    "tags": [
+      "Contato Alienígena",
+      "Carl Sagan",
+      "Exploração Científica",
+      "Drama"
+    ]
+  },
+  {
+    "nome": "V de Vingança",
+    "tema": "Science Fiction",
+    "descricao": "Em uma Grã-Bretanha futurista e totalitária, um vigilante mascarado conhecido apenas como 'V' inicia uma campanha complexa para derrubar o regime fascista. Inspirador e politicamente carregado, explora temas de liberdade, resistência e individualidade.",
+    "ano": 2005,
+    "link": "https://pt.wikipedia.org/wiki/V_de_Vingan%C3%A7a_(filme)",
+    "tags": [
+      "Distopia Política",
+      "Ação",
+      "Revolução",
+      "Graphic Novel"
+    ]
+  }
+]
